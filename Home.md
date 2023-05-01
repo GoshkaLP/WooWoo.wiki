@@ -4,4 +4,4 @@
 ## На главной странице Вы можете увидеть 
 * Предлагаемые для просмотра [анкеты](https://github.com/GoshkaLP/WooWoo/wiki/Анкета)
 * [Ежедневный гороскоп](https://github.com/GoshkaLP/WooWoo/wiki/Гороскоп)
-* Тест 16personalities
+* [Тест 16personalities](https://github.com/GoshkaLP/WooWoo/wiki/Тест-16personalities)
